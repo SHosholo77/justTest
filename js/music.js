@@ -133,10 +133,6 @@ function playTrackAtHistoryIndex(autoPlay = false) {
     if (artistTitleEl) {
         artistTitleEl.textContent = getArtistName(track);
     }
-
-    if (descriptionEl) {
-        descriptionEl.textContent = syncTrackDescription(track);
-    }
 }
 
 function loadRandomTrack(autoPlay = false) {
